@@ -1,7 +1,7 @@
 **Q:** In the grid source input files, there is a reference to the file *meanrjb.bin* located in the
 bin directory. I do not see this file or directory in the GitHub repository?
 
-**A:** The file [getmeanrjf.v2.f](https://github.com/usgs/nshmp-haz-fortran/blob/master/src/util/getmeanrjf.f) should be compiled and used to create the various 'meanrjb' distance correction tables that are required when processing grid sources. They are not stored in the GitHub repository.
+**A:** The file [getmeanrjf.v2.f](https://github.com/usgs/nshmp-haz-fortran/blob/master/src/util/getmeanrjf.f) should be compiled and used to create the various 'meanrjb' distance correction tables that are required when processing grid sources. They are not stored in the GitHub repository.  
 (Answered by Peter Powers (pmpowers@usgs.gov) on 6/10/15) 
 
 **Q:** In the USGS source code for the 2014 NSHM, there is a *bin2ascii* utility program.
