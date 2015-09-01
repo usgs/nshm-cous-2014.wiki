@@ -1,8 +1,8 @@
 **Q:** In the gridded source input files, there is a reference to the file *meanrjb.bin* located in the
 bin directory. I do not see this file or directory in the GitHub repository?
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*A:** The file [getmeanrjf.v2.f](https://github.com/usgs/nshmp-haz-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/blob/master/src/util/getmeanrjf.f) should be compiled and used to create the various &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;meanrjb' distance correction tables that are required when processing gridded source &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. They are not stored in the GitHub repository.
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Answered by Peter Powers (pmpowers@usgs.gov) on 6/10/15) 
+**A:** The file [getmeanrjf.v2.f](https://github.com/usgs/nshmp-haz/blob/master/src/util/getmeanrjf.f) should be compiled and used to create the various meanrjb' distance correction tables that are required when processing gridded source. They are not stored in the GitHub repository.
+Answered by Peter Powers (pmpowers@usgs.gov) on 6/10/15) 
 
 **Q:** In the USGS source code for the 2014 NSHM, there is a *bin2ascii* utility program.
 Is there a program to go the other way (*ascii2bin*)?
