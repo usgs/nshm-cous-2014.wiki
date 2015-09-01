@@ -1,3 +1,5 @@
 * This is a description of a problem in the model. This problem is related to [Issue 11](https://github.com/usgs/nshmp-haz/issues/11). Hmmm... this didn't become a link
 
+* p.68: For Model 1, the full-source magnitude value listed for the Salt Lake City segment of the Wasatch Fault source is Mw7.3+/-0.2. The Mw value in the input file [wasatch_slc.noclus.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/wasatch_slc.noclu.in) is listed as Mw7.03+/-0.2.
+
 * p.70: For Model 2, the Mw values listed for the Cottonwood-East Bench fault, a hypothetical tear fault, and the Warm Springs fault are listed as Mw6.9+/-0.2, Mw5.4+/-0.2, and Mw 6.7+/-0.2, respectively. The Mw values in the input file [wasatch_slc.cluster.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/wasatch_slc.cluster.in) for the hypothetical tear fault and the Warm Springs fault are listed as Mw4.2+/-0.2 and Mw6.23+/-0.2, respectively.
