@@ -4,7 +4,7 @@
 
 * p.27 (Figure 18): Figure caption should read: Maps showing incremental seismicity-rate grids from alternative smoothing methods. A, fixed-correlation-length smoothing method and B, adaptive-correlation-length smoothing method . Scale bar should be labeled 10^a-value.
 
-* p.54 (Figure 36): Figure captions should read: Maps showing incremental seismicity-rate grids from alternative smoothing methods. A, fixed-correlation-length smoothing method and B, adaptive-correlation-length smoothing method . Scale bar should be labeled 10^a-value.
+* p.54 (Figure 36): Figure caption should read: Maps showing incremental seismicity-rate grids from alternative smoothing methods. A, fixed-correlation-length smoothing method and B, adaptive-correlation-length smoothing method . Scale bar should be labeled 10^a-value.
 
 * p.68: For Model 1, the full-source magnitude value listed for the Salt Lake City segment of the Wasatch Fault source is Mw7.03+/-0.2. The Mw value in the input file [wasatch_slc.noclus.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/wasatch_slc.noclu.in) is listed as Mw7.07+/-0.2.
 
