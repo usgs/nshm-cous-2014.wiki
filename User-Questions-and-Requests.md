@@ -10,3 +10,7 @@ Is there a program to go the other way (*ascii2bin*)?
 **A:** There is no *ascii2bin* program. Essentially, all you need to do is store the relevant
 activity matrix in a 1D vector and write it using "putbuf2" from the iosubs library. 
 (Answered by Steve Harmsen (harmsen@usgs.gov) on 8/3/15)
+
+**Q:** Why are the number of records in the Charleston grid files higher than the box limit listed in the Charleston input files?
+
+**A:** The Charleston agrids have longer headers than other agrid files. The header is 896 bytes long and basically replicates the information in the input files. The long header is indicated by the 20 in line 11 of the Charleston input files (e.g. [CEUSchar_2014_I.ssc67.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/CEUS/gridded/CEUSchar_2014_l.ssc67.in)).
