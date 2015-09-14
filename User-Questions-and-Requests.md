@@ -17,4 +17,4 @@ activity matrix in a 1D vector and write it using "putbuf2" from the iosubs libr
 
 **Q:** Can users interpolate the amplification factors for any desired period/frequency? If yes, is it a simple linear interpolation?
 
-**A:** The USGS does not have any guidance on how to extend the GMMs we use and you should contact the author/developer of the GMM directly.
+**A:** The USGS does not have any guidance on how to extend the GMMs we use and you should contact the author/developer of the GMM directly. (Answered by Peter Powers (pmpowers@usgs.gov) on 9/9/15)
