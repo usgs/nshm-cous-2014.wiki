@@ -42,3 +42,7 @@ activity matrix in a 1D vector and write it using "putbuf2" from the iosubs libr
 **Q:** There are differences in fault geometries between the WUS geologic ([2014WUSgeo.char.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/2014WUSgeo.char.in)) and geodetic model ([2014WUSbird.char.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/2014WUSbird.char.in)) fault input files (e.g. the 632 Squaw Creek Fault). Most of the differences are minor but is there a reason for some or all of these differences?
 
 **A:** For all faults except the West Vally, the geometries were updated between handing off the traces to the geodetic modelers and finalization of the geologic model. Consider the additional epistemic uncertainty, if you will. The West Valley is simply a truncation at 3 decimal places without rounding; not sure where in the process this occurred but it should not affect hazard significantly. (Answered by Peter Powers (pmpowers@usgs.gov) on 8/24/15)
+
+**Q:** Are grid files available in ascii format for both the CEUS and the WUS?
+
+**A:** There are XML forms of the grid sources in the [nshmp-model-cous-2014](https://github.com/usgs/nshmp-model-cous-2014) directory, but they have not yet been finalized. (Answered by Peter Powers (pmpowers@usgs.gov) on 8/24/15)
