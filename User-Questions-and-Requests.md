@@ -14,3 +14,7 @@ activity matrix in a 1D vector and write it using "putbuf2" from the iosubs libr
 **Q:** Why are the number of records in the Charleston agrid files (e.g. [agrid_char_l.2013.ssc](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/CEUS/gridded/GR_DOS/agrid_charl_l.2013.ssc)) higher than the box limit listed in the Charleston input files?
 
 **A:** The Charleston agrids have longer headers than other agrid files. The header is 896 bytes long and basically replicates the information in the input files. The long header is indicated by the 20 in line 11 of the Charleston input files (e.g. [CEUSchar_2014_l.ssc67.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/CEUS/gridded/CEUSchar_2014_l.ssc67.in)). (Answered by Peter Powers (pmpowers@usgs.gov) on 8/27/15)
+
+**Q:** Can users interpolate the amplification factors for any desired period/frequency? If yes, is it a simple linear interpolation?
+
+**A:** The USGS does not have any guidance on how to extend the GMMs we use and you should contact the author/developer of the GMM directly.
