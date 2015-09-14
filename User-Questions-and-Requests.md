@@ -18,3 +18,7 @@ activity matrix in a 1D vector and write it using "putbuf2" from the iosubs libr
 **Q:** Can users interpolate the amplification factors for any desired period/frequency? If yes, is it a simple linear interpolation?
 
 **A:** The USGS does not have any guidance on how to extend the GMMs we use and you should contact the author/developer of the GMM directly. (Answered by Peter Powers (pmpowers@usgs.gov) on 9/9/15)
+
+**Q:** Frequency-dependent factors are provided in Table 14 of the OFR to convert from hard frock (NEHRP site class A) to firm rock (NEHRP site class B/C). When comparing the values in file [P11A_Rcd.rev](https://github.com/usgs/nshmp-haz-fortran/blob/master/scripts/GR/P11A_Rcd.rev) to the hard rock values, the amplification factors are different from Table 14 values. How are the GMMs corrected for the B/C boundary?
+
+**A:** The table files are all for hard rock (NEHRP site class A). In the fortran GMM implementation of the above models, there is a coefficient called 'bcfac' that is added if the site is soft-rock (search for the _amean11_ function). These models all work in log10 ground-motion space (not natural log space, as is the norm) and in units of cm/s^2 (not m/s^2, as is the norm). 'bcfac' is also in this space and in these units. Table 14 was created to give a scaling that is comparable to other GMM implementations so some conversion has been applied and it is inappropriate to use the values from the table to scale values coming out of the GMMs.
