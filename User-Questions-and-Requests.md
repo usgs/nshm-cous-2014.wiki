@@ -25,4 +25,4 @@ activity matrix in a 1D vector and write it using "putbuf2" from the iosubs libr
 
 **Q:** There is a comment in the fortran code [hazgridXnga13l.f](https://github.com/usgs/nshmp-haz-fortran/blob/master/src/hazgridXnga13l.f) which says 'Jan 3 2014: Apply same high-limit (40 hz) median clamp in AB06',A08',Pez11.' Would you explain more about this modification?
 
-**A:** The comment refers to the soft rock period <=0.024 (40 Hz) distance decay (clamping) that is applied per Gail Atkinson's recommendation. The relevant lines from function _amean11_ in the fortran code are (jf is a period index): _if(jf.eq.12.or.jf.eq.11)then, amean = amean -0.3 + 0.15*rl_ (Answered by Peter Powers (pmpowers@usgs.gov) on 9/9/15)
+**A:** The comment refers to the soft rock period <=0.024 (40 Hz) distance decay (clamping) that is applied per Gail Atkinson's recommendation. The relevant lines from function _amean11_ in the fortran code are: _if(jf.eq.12.or.jf.eq.11)then, amean = amean -0.3 + 0.15*rl_ (jf is a period index)(Answered by Peter Powers (pmpowers@usgs.gov) on 9/9/15)
