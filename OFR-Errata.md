@@ -12,6 +12,8 @@
 
 * p.70: For Model 2, the Mw values listed for the Cottonwood-East Bench fault, a hypothetical tear fault, and the Warm Springs fault are listed as Mw6.9+/-0.2, Mw5.4+/-0.2, and Mw 6.7+/-0.2, respectively. The Mw values in the input file [wasatch_slc.cluster.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/wasatch_slc.cluster.in) for the hypothetical tear fault and the Warm Springs fault are listed as Mw4.2+/-0.2 and Mw6.23+/-0.2, respectively.
 
+* p.169 (Table 19): 2014 weights listed for AB(03)Global, AB(03)Cascadia, Zhao et al(06), and BCHydro(12) are listed as 0.1667, 0.1667, 0.33, and 0.33, respectively. Input files (e.g. [CAdeep.2014.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/gridded/CAdeep.2014.in)) list the weights as 0.1665, 0.1665, 0.334, and 0.333, respectively.
+
 * p.194 (Figure 140): Figures for 140-B and 140-C are identical.
 
 * p.195 (Figure 141): Figures for 141-B and 141-C are identical.
