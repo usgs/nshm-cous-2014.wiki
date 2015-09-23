@@ -92,3 +92,8 @@ Finally, we get to the Wasatch and West Vally fault in the Salt Lake City area. 
 **Q:** Are grid files available in ascii format for both the CEUS and the WUS?
 
 **A:** There are XML forms of the grid sources in the [nshmp-model-cous-2014](https://github.com/usgs/nshmp-model-cous-2014) directory, but they have not yet been finalized. (Answered by Peter Powers (pmpowers@usgs.gov) on 8/24/15)
+
+**Q:** Are the UCERF3 grid files available for download?
+
+**A:** Yes, the UCERF3 solutions are available [here](http://opensha.usc.edu/trac/wiki/UCERF3FaultSystemSolutions). There are also reformatted and reduced versions, the likes of which will be used in future NSHM products and hazard analyses [here](https://github.com/usgs/nshmp-model-cous-2014/tree/master/Western%20US/System).
+(Answered by Peter Powers (pmpowers@usgs.gov) on 9/22/15)
