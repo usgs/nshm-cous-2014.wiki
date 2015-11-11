@@ -2,9 +2,13 @@
 
 * p.27 (Figure 18): Figure caption should read: Maps showing incremental seismicity-rate grids from alternative smoothing methods. A, fixed-correlation-length smoothing method and B, adaptive-correlation-length smoothing method . Scale bar should be labeled 10^a-value.
 
+* p.34 (Figure 23): Earthquake recurrence model branches [500yr | 750yr & 1500yr] should be connected to 500yr box in previous column.
+
 * p.46 (Figure 31): Includes Meers GR branch, although none exists in code (2008 or 2014); see [CEUScm2014.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/CEUS/faults/CEUScm2014.in). See [Issue #11](https://github.com/usgs/nshmp-haz/issues/11).
 
-* p.51 (Figure 34): Change 'earthquakies' to 'earthquakes', wrong smoothing weights, wrong truncated GR MMax. See [Issue #11](https://github.com/usgs/nshmp-haz/issues/11).
+* p.51 (Figure 34): Change 'earthquakies' to 'earthquakes'
+  * wrong smoothing weights, wrong truncated GR MMax. See [Issue #11](https://github.com/usgs/nshmp-haz/issues/11).
+  * flkgldf
 
 * p.54 (Figure 36): Figure caption should read: Maps showing incremental seismicity-rate grids from alternative smoothing methods. A, fixed-correlation-length smoothing method and B, adaptive-correlation-length smoothing method . Scale bar should be labeled 10^a-value.
 
