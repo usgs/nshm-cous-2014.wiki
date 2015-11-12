@@ -1,15 +1,17 @@
+* p.19 (Figure 13): Adaptive smoothing should have 0.4 wieght, fixed [kernel] 0.6 weight. Smoothing terminology should also be consistent with text and Figure 34 (CEUS); pick one or the other.
+
 * p.26 (Table 2): The column headers should read Zone, Mw>=4.7, Mw>=3.7, and Mw>=2.7 (2nd and 4th columns are switched).
 
 * p.27 (Figure 18): Figure caption should read: Maps showing incremental seismicity-rate grids from alternative smoothing methods. A, fixed-correlation-length smoothing method and B, adaptive-correlation-length smoothing method . Scale bar should be labeled 10^a-value.
 
 * p.34 (Figure 23): Earthquake recurrence model branches [500yr | 750yr & 1500yr] should be connected to 500yr box in previous column.
 
-* p.46 (Figure 31): Includes Meers GR branch, although none exists in code (2008 or 2014); see [CEUScm2014.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/CEUS/faults/CEUScm2014.in). See [Issue #11](https://github.com/usgs/nshmp-haz/issues/11).
+* p.46 (Figure 31): The USGS Meers faultmodel, in both 2008 and 2014, is only represented by a 'characterisitc' of 'full-source' rupture of M<sub>W</sub>=7 with uncertainty. The 'partial-source rupture' should be removed and the weight of the 'full-source rupture' increased to 0.5.
 
 * p.51 (Figure 34):
-    - Change 'earthquakies' to 'earthquakes'
-    - Wrong smoothing weights
-    - wrong truncated GR MMax. See [Issue #11](https://github.com/usgs/nshmp-haz/issues/11).
+    - 'earthquakes' instead of 'earthquakies' (3rd column).
+    - Smoothing weights should be 0.4 (nearest-neighbor) nd 0.6 (fixed-distance); terminology should be consistent with Figure 13.
+    - Truncated GR mMax should be 7.5.
 
 * p.54 (Figure 36): Figure caption should read: Maps showing incremental seismicity-rate grids from alternative smoothing methods. A, fixed-correlation-length smoothing method and B, adaptive-correlation-length smoothing method . Scale bar should be labeled 10^a-value.
 
