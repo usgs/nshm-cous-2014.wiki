@@ -8,6 +8,8 @@
 
 * p.46 (Figure 31): The USGS Meers faultmodel, in both 2008 and 2014, is only represented by a 'characterisitc' of 'full-source' rupture of M<sub>W</sub>=7 with uncertainty. The 'partial-source rupture' should be removed and the weight of the 'full-source rupture' increased to 0.5.
 
+* p.50-51, or p.55-58: Except with discussion of Oregon, no general mention is made of what smoothing methods were used to computs the rate of deep (slab) seismicity sources: Gaussian kernel with a fixed correlation length of 50km. 
+
 * p.51 (Figure 34):
     - 'earthquakes' instead of 'earthquakies' (3rd column).
     - Smoothing weights should be 0.4 (nearest-neighbor) nd 0.6 (fixed-distance); terminology should be consistent with Figure 13.
