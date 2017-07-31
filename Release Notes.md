@@ -1,5 +1,5 @@
 
-### Version 4.0.0
+## Version 4.0.0
 
 The initial release of the 2014 NSHM for the Conterminous U.S was created with a hybrid codebase and is not represented in this repository:
 
@@ -9,4 +9,4 @@ The initial release of the 2014 NSHM for the Conterminous U.S was created with a
 The above codes and inputs were used to copmpute hazard curves for PGA, and 5-Hz and 1-Hz spectral periods for a site class with Vs30 = 760 m/s. These curves were accepted for use by the BSSC for 
 
 
-### Version 4.1.0
+## Version 4.1.0
